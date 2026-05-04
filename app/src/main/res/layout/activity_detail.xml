@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/screen_background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <Button
+            android:id="@+id/buttonBack"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/back_button" />
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            app:cardCornerRadius="24dp"
+            app:cardUseCompatPadding="true"
+            app:strokeColor="@color/card_stroke"
+            app:strokeWidth="1dp">
+
+            <ImageView
+                android:id="@+id/imageDetail"
+                android:layout_width="match_parent"
+                android:layout_height="240dp"
+                android:contentDescription="@string/location_image_description"
+                android:scaleType="centerCrop"
+                tools:src="@drawable/location_gatwala" />
+        </com.google.android.material.card.MaterialCardView>
+
+        <TextView
+            android:id="@+id/textDetailName"
+            style="@style/LocationTitleText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            tools:text="Gatwala Wildlife Park" />
+
+        <TextView
+            android:id="@+id/textDetailPlace"
+            style="@style/LocationBodyText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            tools:text="Faisalabad, Punjab, Pakistan" />
+
+        <TextView
+            style="@style/SectionLabelText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="@string/last_visited_label" />
+
+        <TextView
+            android:id="@+id/textLastVisitedValue"
+            style="@style/LocationBodyText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            tools:text="12 April 2026" />
+
+        <TextView
+            style="@style/SectionLabelText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="@string/description_label" />
+
+        <TextView
+            android:id="@+id/textDescriptionValue"
+            style="@style/LocationBodyText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            tools:text="A calm green park with walking tracks and picnic areas." />
+
+        <TextView
+            style="@style/SectionLabelText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="@string/rating_label" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <RatingBar
+                android:id="@+id/ratingBarDetail"
+                style="?android:attr/ratingBarStyleSmall"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:isIndicator="true"
+                android:numStars="5"
+                android:stepSize="0.5" />
+
+            <TextView
+                android:id="@+id/textRatingValue"
+                style="@style/LocationBodyText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                tools:text="4.5 / 5" />
+        </LinearLayout>
+
+        <TextView
+            style="@style/SectionLabelText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="@string/best_season_label" />
+
+        <Spinner
+            android:id="@+id/spinnerBestSeason"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <TextView
+            style="@style/SectionLabelText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="@string/travel_style_label" />
+
+        <RadioGroup
+            android:id="@+id/radioGroupTravelStyle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <RadioButton
+                android:id="@+id/radioSolo"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/travel_style_solo" />
+
+            <RadioButton
+                android:id="@+id/radioFriends"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/travel_style_friends" />
+
+            <RadioButton
+                android:id="@+id/radioFamily"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/travel_style_family" />
+        </RadioGroup>
+
+        <CheckBox
+            android:id="@+id/checkboxFamilyFriendly"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="@string/family_friendly_label" />
+
+    </LinearLayout>
+</ScrollView>

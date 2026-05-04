@@ -1,0 +1,49 @@
+<resources>
+    <string name="app_name">ContestGame</string>
+
+    <string name="main_title">Wish You Were Here</string>
+    <string name="main_subtitle">Tap a place to see full details, rating and visit information.</string>
+
+    <string name="back_button">Back to gallery</string>
+    <string name="location_image_description">Location image</string>
+
+    <string name="last_visited_label">Last visited</string>
+    <string name="description_label">About this place</string>
+    <string name="rating_label">Rating</string>
+    <string name="best_season_label">Best season</string>
+    <string name="travel_style_label">Travel style</string>
+    <string name="family_friendly_label">Family friendly</string>
+
+    <string name="travel_style_solo">Solo</string>
+    <string name="travel_style_friends">Friends</string>
+    <string name="travel_style_family">Family</string>
+
+    <string name="rating_value">%1$.1f / 5</string>
+
+    <string name="location_1_name">Sydney Opera House</string>
+    <string name="location_1_place">Sydney, New South Wales, Australia</string>
+    <string name="location_1_last_visited">12 April 2026</string>
+    <string name="location_1_description">An iconic harbour landmark with stunning architecture and a famous waterfront view.</string>
+
+    <string name="location_2_name">Bondi Beach</string>
+    <string name="location_2_place">Sydney, New South Wales, Australia</string>
+    <string name="location_2_last_visited">22 March 2026</string>
+    <string name="location_2_description">A popular beach with soft sand, ocean views and a lively coastal atmosphere.</string>
+
+    <string name="location_3_name">Great Ocean Road</string>
+    <string name="location_3_place">Victoria, Australia</string>
+    <string name="location_3_last_visited">5 February 2026</string>
+    <string name="location_3_description">A scenic coastal drive known for dramatic cliffs, beaches and unforgettable views.</string>
+
+    <string name="location_4_name">Uluru</string>
+    <string name="location_4_place">Northern Territory, Australia</string>
+    <string name="location_4_last_visited">28 January 2026</string>
+    <string name="location_4_description">A powerful cultural and natural landmark that is especially beautiful at sunrise and sunset.</string>
+
+    <string-array name="best_seasons">
+        <item>Spring</item>
+        <item>Summer</item>
+        <item>Autumn</item>
+        <item>Winter</item>
+    </string-array>
+</resources>
